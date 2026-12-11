@@ -1,0 +1,21 @@
+# dependencies & builds
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# secrets (never commit)
+.env
+.env*.local
+
+# contact-form inquiries (private data)
+site/data/
+
+# private raw material & build zips (not part of the website code)
+Experience/
+Raw Data/
+Reference/
+deploy/
+
+.DS_Store
+Thumbs.db

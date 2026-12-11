@@ -1,0 +1,7 @@
+node_modules
+.next
+out
+.env*.local
+# contact form inquiries (private data)
+data/
+*.tsbuildinfo
